@@ -1,14 +1,20 @@
 #!/bin/bash
+echo "=================================================="
 echo "SysHealth Script"
-echo ""
-echo "Uptime/CPU, RAM:"
+echo "Hostname: $(hostname)"
+echo "Date: $(date)"
+echo "=================================================="
+echo "Uptime:"
+uptime
+echo "=================================================="
+echo "RAM:"
 free -h
-echo ""
+echo "=================================================="
 echo "Disk Usage:"
 df -h
-echo ""
+echo "=================================================="
 echo "Failed services:"
 systemctl --failed
-echo ""
+echo "=================================================="
 echo "Ports:"
 ss -tulpn
